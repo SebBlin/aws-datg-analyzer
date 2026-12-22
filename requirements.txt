@@ -13,7 +13,7 @@ redis==5.0.1
 openai==1.6.1
 anthropic==0.18.0
 langchain==0.1.0
-langchain-openai==0.0.5
+langchain-openai==1.1.14
 langchain-anthropic==0.0.4
 langchain-community==0.0.10
 
